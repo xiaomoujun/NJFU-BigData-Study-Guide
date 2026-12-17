@@ -6,12 +6,16 @@
 
 ## 课程目录
 
+按照年级 → 学期 → 课程组织资料。随着课程完成逐步补充其他年级与学期。
+
+### 大三上学期（2026 年秋季）
+
 | 课程 | 资料 |
 | --- | --- |
-| 时间序列分析方法 | [考点笔记](courses/time-series/README.md) |
-| 决策科学与艺术 | [复习指南](courses/decision-science/README.md) |
-| 数据结构管理 | [复习笔记与算法实验](courses/data-structures/README.md) · [C 源代码](courses/data-structures/code/) |
-| 碳中和经济学 | [复习指南](courses/carbon-neutrality-economics/README.md) |
+| 时间序列分析方法 | [考点笔记](大三/上学期/时间序列分析方法/README.md) |
+| 决策科学与艺术 | [期末重点复习讲义 PDF](大三/上学期/决策科学与艺术/决策科学与艺术_期末重点复习讲义.pdf) · [课程目录](大三/上学期/决策科学与艺术/) |
+| 数据结构管理 | [复习笔记与算法实验](大三/上学期/数据结构管理/README.md) · [C 源代码](大三/上学期/数据结构管理/code/) |
+| 碳中和经济学 | [复习指南](大三/上学期/碳中和经济学/README.md) |
 
 ## 如何使用
 
