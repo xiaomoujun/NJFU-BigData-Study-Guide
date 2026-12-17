@@ -8,7 +8,7 @@
 
 | 课程 | 资料 |
 | --- | --- |
-| 时间序列分析方法 | [考点笔记](courses/time-series/README.md) · [R 实例](courses/time-series/examples.R) |
+| 时间序列分析方法 | [考点笔记](courses/time-series/README.md) |
 | 决策科学与艺术 | [复习指南](courses/decision-science/README.md) |
 | 数据结构管理 | [复习笔记与算法实验](courses/data-structures/README.md) · [C 源代码](courses/data-structures/code/) |
 | 碳中和经济学 | [复习指南](courses/carbon-neutrality-economics/README.md) |
